@@ -1,5 +1,7 @@
 # Grocify — Grocery Delivery Landing Page
 
+**Live:** [grocery-flame.vercel.app](https://grocery-flame.vercel.app)
+
 A single-page hero section for a fictional 15-minute grocery delivery brand, built with plain HTML and Tailwind CSS. A front-end practice project for layout, background imagery and hover transitions with utility classes.
 
 > A learning project: the links and buttons are placeholders and there is no shopping or ordering logic.
